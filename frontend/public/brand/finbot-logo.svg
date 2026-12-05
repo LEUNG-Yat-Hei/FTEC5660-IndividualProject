@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="48" viewBox="0 0 220 48" fill="none">
+  <rect x="2" y="4" width="40" height="40" rx="13" fill="#155EEF"/>
+  <path d="M22 10v4" stroke="#5EEAD4" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="11" y="16" width="22" height="18" rx="6" fill="white"/>
+  <circle cx="18" cy="23" r="1.8" fill="#155EEF"/>
+  <circle cx="26" cy="23" r="1.8" fill="#155EEF"/>
+  <path d="M18 29h8" stroke="#14B8A6" stroke-width="2" stroke-linecap="round"/>
+  <text x="54" y="33" fill="#102A56" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">FinBot</text>
+</svg>

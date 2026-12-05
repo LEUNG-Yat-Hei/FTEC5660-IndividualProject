@@ -1,0 +1,21 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Node.js and Next.js
+node_modules/
+.next/
+*.tsbuildinfo
+
+# Local logs and OS files
+*.log
+.DS_Store
+Thumbs.db

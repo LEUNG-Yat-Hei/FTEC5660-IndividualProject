@@ -1,0 +1,117 @@
+@import "tailwindcss";
+@import "./finbot-theme.css";
+
+@source "../../node_modules/streamdown/dist/*.js";
+
+/* FinBot chat UI */
+
+html,
+body {
+  height: 100%;
+}
+
+@keyframes fb-dot {
+  0%, 80%, 100% { opacity: 0.25; }
+  40% { opacity: 1; }
+}
+
+.fb-typing span {
+  animation: fb-dot 1.2s infinite ease;
+}
+.fb-typing span:nth-child(2) { animation-delay: 0.15s; }
+.fb-typing span:nth-child(3) { animation-delay: 0.3s; }
+
+.fb-markdown > :first-child {
+  margin-top: 0;
+}
+
+.fb-markdown > :last-child {
+  margin-bottom: 0;
+}
+
+.fb-markdown p,
+.fb-markdown ul,
+.fb-markdown ol,
+.fb-markdown blockquote,
+.fb-markdown pre,
+.fb-markdown table {
+  margin: 0.75rem 0;
+}
+
+.fb-markdown h1,
+.fb-markdown h2,
+.fb-markdown h3,
+.fb-markdown h4 {
+  color: var(--color-brand-deep);
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 1.25rem 0 0.5rem;
+}
+
+.fb-markdown h1 { font-size: 1.5rem; }
+.fb-markdown h2 { font-size: 1.25rem; }
+.fb-markdown h3 { font-size: 1.125rem; }
+.fb-markdown h4 { font-size: 1rem; }
+
+.fb-markdown ul,
+.fb-markdown ol {
+  padding-left: 1.5rem;
+}
+
+.fb-markdown ul {
+  list-style: disc;
+}
+
+.fb-markdown ol {
+  list-style: decimal;
+}
+
+.fb-markdown li + li {
+  margin-top: 0.25rem;
+}
+
+.fb-markdown blockquote {
+  border-left: 3px solid var(--color-accent);
+  padding-left: 0.75rem;
+}
+
+.fb-markdown code {
+  background: var(--color-field);
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  padding: 0.1rem 0.25rem;
+}
+
+.fb-markdown pre {
+  background: var(--color-brand-deep);
+  color: white;
+  overflow-x: auto;
+  padding: 0.75rem;
+}
+
+.fb-markdown pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+.fb-markdown table {
+  border-collapse: collapse;
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.fb-markdown th,
+.fb-markdown td {
+  border: 1px solid var(--color-line);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.fb-markdown th {
+  background: white;
+  font-weight: 600;
+}

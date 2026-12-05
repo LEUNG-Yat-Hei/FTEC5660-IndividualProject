@@ -1,0 +1,113 @@
+@theme {
+  --color-brand: #155eef;
+  --color-brand-hover: #0b4fd6;
+  --color-brand-active: #0642b3;
+  --color-brand-bright: #3b82f6;
+  --color-brand-line: #155eef;
+  --color-brand-navy: #102a56;
+  --color-brand-deep: #102a56;
+  --color-brand-tint: #eff6ff;
+
+  --color-accent: #14b8a6;
+
+  --color-amber: #b45309;
+  --color-amber-soft: #fff7ed;
+
+  --color-ink: #111827;
+  --color-ink-2: #374151;
+  --color-ink-3: #6b7280;
+  --color-ink-4: #9ca3af;
+  --color-ink-disclaimer: #cbd5e1;
+
+  --color-surface: #ffffff;
+  --color-panel: #f8fafc;
+  --color-field: #f1f5f9;
+  --color-field-hover: #e2e8f0;
+  --color-line: #e2e8f0;
+  --color-line-soft: #f1f5f9;
+
+  --color-up: #dc2626;
+  --color-down: #059669;
+
+  --font-sans: Arial, "Helvetica Neue", Tahoma, "PingFang SC", "PingFangSC-Regular",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-num: "DIN Alternate", "Roboto Condensed", Arial, sans-serif;
+
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-md: 18px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 28px;
+  --text-3xl: 32px;
+  --text-4xl: 42px;
+  --text-num: 46px;
+
+  --radius-brand: 8px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --shadow-float: 0 6px 12px rgb(15 23 42 / 0.1);
+  --shadow-card: 0 5px 16px rgb(15 23 42 / 0.12);
+  --shadow-soft: 0 4px 32px rgb(15 23 42 / 0.06);
+
+  --container-site: 1440px;
+  --container-site-sm: 1280px;
+  --spacing-header: 100px;
+
+  --ease-brand: ease;
+  --default-transition-duration: 300ms;
+}
+
+:root {
+  --overlay: rgb(15 23 42 / 0.7);
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.5;
+}
+
+@media (max-width: 767px) {
+  body { font-size: var(--text-sm); }
+}
+
+.fb-title-bar {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 12px;
+  font-weight: 600;
+}
+
+.fb-title-bar::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 48px;
+  height: 4px;
+  border-radius: 9999px;
+  background: var(--color-accent);
+}
+
+.fb-tab { position: relative; transition: all 0.3s; }
+.fb-tab::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  height: 3px;
+  width: 100%;
+  max-width: 110px;
+  background: var(--color-accent);
+  opacity: 0;
+  transition: all 0.3s;
+}
+.fb-tab[aria-selected="true"]::after,
+.fb-tab:hover::after { opacity: 1; }
+
+.fb-num { font-family: var(--font-num); font-variant-numeric: tabular-nums; }
